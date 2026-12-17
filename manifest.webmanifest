@@ -1,0 +1,10 @@
+{
+  "name": "FOCUS — Minha Evolução",
+  "short_name": "FOCUS",
+  "description": "Rotina, treinos, hábitos e finanças em um só lugar.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d100f",
+  "theme_color": "#101211",
+  "lang": "pt-BR"
+}
